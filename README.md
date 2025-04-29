@@ -4,7 +4,7 @@ Minimalistic state machines for TypeScript and React.
 
 # Installation
 
-    $ npm i gosukiwi/micromachines
+    $ npm i beezwax/micro-machines
 
 # Quickstart
 
