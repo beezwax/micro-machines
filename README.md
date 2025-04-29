@@ -36,9 +36,7 @@ const peopleMachine = () =>
 
 A [machine](https://developer.mozilla.org/en-US/docs/Glossary/State_machine)
 is a set of states, transitions between those states, and some data called
-context.
-
-In the above example we create a machine that fetches people though a
+context. In the above example we create a machine that fetches people though a
 fictional People API.
 
 State machines make it very easy to run a process and track its progress:
